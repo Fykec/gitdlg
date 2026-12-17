@@ -2,7 +2,7 @@
 
 **git dialog** — a TUI dialog editor for Git commit messages.
 
-Built with Zig 0.16 and [libvaxis](https://github.com/rockorager/libvaxis). Use it as `$GIT_EDITOR` / `core.editor` when you want a structured Subject + Body form instead of a plain text file.
+Built with Zig 0.17 and [libvaxis](https://github.com/rockorager/libvaxis). Use it as `$GIT_EDITOR` / `core.editor` when you want a structured Subject + Body form instead of a plain text file.
 
 [中文文档](README.zh-CN.md)
 
@@ -23,10 +23,11 @@ Built with Zig 0.16 and [libvaxis](https://github.com/rockorager/libvaxis). Use 
 
 ## Build & install
 
-Requires [Zig](https://ziglang.org/) **0.16+**.
+Requires [Zig](https://ziglang.org/) **0.17.0** or later. Tested with **0.17.1**.
 
 ```bash
 cd /path/to/gitdlg
+zig version
 make build
 make install
 gitdlg --help
@@ -47,7 +48,7 @@ zig build -Doptimize=ReleaseFast
 
 > **No Zig?** If you prefer not to compile the Zig version, check out the [`py`](https://github.com/Fykec/gitdlg/tree/py) branch for a pure Python 3 implementation.
 
-### Install Zig 0.16 (if missing)
+### Install Zig 0.17 (if missing)
 
 **macOS:** `brew install zig`
 
@@ -55,10 +56,11 @@ zig build -Doptimize=ReleaseFast
 
 ```bash
 curl -fsSL -o /tmp/zig.tar.xz \
-  https://ziglang.org/download/0.16.0/zig-x86_64-linux-0.16.0.tar.xz
+  https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz
+mkdir -p ~/.local/opt
 tar -xf /tmp/zig.tar.xz -C ~/.local/opt
-export PATH="$HOME/.local/opt/zig-x86_64-linux-0.16.0:$PATH"
-echo 'export PATH="$HOME/.local/opt/zig-x86_64-linux-0.16.0:$PATH"' >> ~/.bashrc
+export PATH="$HOME/.local/opt/zig-x86_64-linux-0.17.1:$PATH"
+echo 'export PATH="$HOME/.local/opt/zig-x86_64-linux-0.17.1:$PATH"' >> ~/.bashrc
 ```
 
 Mirrors: [community mirror list](https://ziglang.org/download/community-mirrors.txt)

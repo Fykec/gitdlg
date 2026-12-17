@@ -2,11 +2,11 @@
     .name = .gitdlg,
     .version = "0.1.0",
     .fingerprint = 0x810c0f1a30552237,
-    .minimum_zig_version = "0.16.0",
+    .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .vaxis = .{
-            .url = "git+https://github.com/rockorager/libvaxis#a367b89da09bfe5e1b628501940de5b4f858f5f3",
-            .hash = "vaxis-0.6.0-BWNV_HHwCQB451KS7A8SMykALblPmGwHnzSfiJHjN3_9",
+            .url = "git+https://github.com/rockorager/libvaxis#f1fed1a204f6f649cfca331728661f669532521d",
+            .hash = "vaxis-0.6.0-BWNV_ERmEwCQg6lDnKUXL9r2bbaMITn2MyLXVRbwXnY1",
         },
     },
     .paths = .{

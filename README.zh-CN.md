@@ -2,7 +2,7 @@
 
 **git dialog** — 面向 Git 提交信息的 TUI 对话框编辑器。
 
-基于 Zig 0.16 与 [libvaxis](https://github.com/rockorager/libvaxis)。作为 `$GIT_EDITOR` / `core.editor` 使用时，用 Subject + Body 表单替代纯文本编辑。
+基于 Zig 0.17 与 [libvaxis](https://github.com/rockorager/libvaxis)。作为 `$GIT_EDITOR` / `core.editor` 使用时，用 Subject + Body 表单替代纯文本编辑。
 
 [English README](README.md)
 
@@ -23,10 +23,11 @@
 
 ## 构建与安装
 
-需要 [Zig](https://ziglang.org/) **0.16+**。
+需要 [Zig](https://ziglang.org/) **0.17.0** 或更高版本，已在 **0.17.1** 上验证。
 
 ```bash
 cd /path/to/gitdlg
+zig version
 make build
 make install
 gitdlg --help
@@ -47,7 +48,7 @@ zig build -Doptimize=ReleaseFast
 
 > **没有 Zig？** 如果不想编译 Zig 版本，可以 checkout 到 [`py`](https://github.com/Fykec/gitdlg/tree/py) 分支，使用纯 Python 3 实现。
 
-### 安装 Zig 0.16（如未安装）
+### 安装 Zig 0.17（如未安装）
 
 **macOS：** `brew install zig`
 
@@ -55,10 +56,11 @@ zig build -Doptimize=ReleaseFast
 
 ```bash
 curl -fsSL -o /tmp/zig.tar.xz \
-  https://ziglang.org/download/0.16.0/zig-x86_64-linux-0.16.0.tar.xz
+  https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz
+mkdir -p ~/.local/opt
 tar -xf /tmp/zig.tar.xz -C ~/.local/opt
-export PATH="$HOME/.local/opt/zig-x86_64-linux-0.16.0:$PATH"
-echo 'export PATH="$HOME/.local/opt/zig-x86_64-linux-0.16.0:$PATH"' >> ~/.bashrc
+export PATH="$HOME/.local/opt/zig-x86_64-linux-0.17.1:$PATH"
+echo 'export PATH="$HOME/.local/opt/zig-x86_64-linux-0.17.1:$PATH"' >> ~/.bashrc
 ```
 
 国内镜像见 [Zig 社区镜像列表](https://ziglang.org/download/community-mirrors.txt)。
